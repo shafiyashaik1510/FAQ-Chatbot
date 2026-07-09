@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What are your working hours?",
+        "answer": "We are open from 9 AM to 6 PM, Monday to Friday."
+    },
+    {
+        "question": "How can I reset my password?",
+        "answer": "Click on 'Forgot Password' on the login page and follow the instructions."
+    },
+    {
+        "question": "Where is your office located?",
+        "answer": "Our office is located in Hyderabad, India."
+    },
+    {
+        "question": "How can I contact customer support?",
+        "answer": "You can contact us by email at support@example.com."
+    },
+    {
+        "question": "Do you offer refunds?",
+        "answer": "Yes. Refunds are available within 30 days of purchase."
+    }
+]
